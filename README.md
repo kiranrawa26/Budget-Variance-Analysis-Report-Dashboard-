@@ -87,7 +87,7 @@ Based on the analysis:
 - Establish regular departmental budget reviews.
 - Use variance thresholds to identify areas requiring management attention.
 
-## 📊 Dashboard
+## 📊 "C:\Users\Kiran\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 135346.png"
 
 The Excel dashboard provides a visual overview of financial performance, helping users understand budget utilization and identify major expense deviations.
 
