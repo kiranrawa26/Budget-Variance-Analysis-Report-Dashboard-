@@ -89,7 +89,8 @@ Based on the analysis:
 
 📊 Dashboard Preview
 
-![Financial Variance Analysis Dashboard](images/dashboard.png)
+<img width="1371" height="637" alt="Screenshot 2026-11-30 135346" src="https://github.com/user-attachments/assets/25dcabe1-4969-41f3-815c-ace28a311814" />
+
 
 The Excel dashboard provides a visual overview of financial performance, helping users understand budget utilization and identify major expense deviations.
 
