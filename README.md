@@ -111,11 +111,6 @@ Through this project, I strengthened my understanding of:
 - Building dashboards to communicate business insights.
 - Converting raw financial data into actionable recommendations.
 
-## 📁 Project Files
-
-- `variance analysis statement.xlsx` – Complete Excel analysis and dashboard.
-
----
 
 **Project Category:** Financial Data Analysis  
 **Tool:** Microsoft Excel  
